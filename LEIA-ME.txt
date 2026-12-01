@@ -1,0 +1,36 @@
+ROTAFOCO PWA - PRIMEIRA VERSÃO
+
+O QUE É
+Esta pasta contém uma versão preparada para instalação como PWA (aplicativo web instalável).
+O conteúdo funcional original foi preservado; foram acrescentados manifesto, ícones, registro do service worker e suporte à instalação.
+
+ANTES DE MIGRAR
+1. Abra a versão HTML que você já usa.
+2. Entre em Backup das suas positivações, anotações e localizações.
+3. Toque em Copiar backup e guarde o texto em um local seguro.
+4. Faça isso antes de começar a usar o endereço hospedado.
+
+IMPORTANTE SOBRE OS DADOS
+As informações de clientes continuam embutidas no HTML.
+As positivações, anotações, localizações e visitas são armazenadas no armazenamento local do navegador/aplicativo.
+Ao mudar do arquivo HTML para um endereço HTTPS, o navegador considera isso outro local e os dados locais antigos não migram automaticamente. Use o backup/restauração do próprio RotaFoco.
+
+COMO PUBLICAR
+O PWA precisa ser servido por HTTPS (ou localhost para testes). Não basta abrir index.html como arquivo.
+Envie TODO o conteúdo desta pasta para uma hospedagem estática HTTPS, mantendo a estrutura:
+- index.html
+- manifest.webmanifest
+- service-worker.js
+- icons/
+
+Depois:
+1. Abra o endereço HTTPS no Chrome do Android com internet.
+2. Aguarde a página carregar completamente uma vez, para guardar as bibliotecas necessárias ao uso offline.
+3. Use o botão Instalar RotaFoco, se aparecer, ou o menu do Chrome > Instalar app / Adicionar à tela inicial.
+4. Abra o aplicativo instalado e restaure o backup anterior.
+
+LIMITAÇÕES DESTA PRIMEIRA VERSÃO
+- O funcionamento offline depende de o primeiro carregamento online ter sido concluído e os recursos externos terem sido armazenados em cache.
+- Mapas, WhatsApp e links externos precisam de internet.
+- Não há sincronização entre aparelhos (uso individual/local).
+- Faça backups periódicos. Limpar os dados do navegador pode apagar as informações locais.
